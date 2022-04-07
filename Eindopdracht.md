@@ -37,6 +37,7 @@ Als extra functionaliteit heb ik dat de gebruiker moet bevestigen dat hij de enq
   * Basic dingen als: padding, margin, flexbox, font-weight, text-transform
   * Maar ook minder gebruikelijk dingen als: Confirm, border-collapse, eventlistener, sessionStorage & querySelector
 * JavaScript uitzetten in de browser
+* CSS uitzetten in de browser
 * [Gegevens opslaan in sessionstorage](https://webscraping.pro/save-input-value-on-page-refresh-using-sessionstorage/)
 * [Contrast checker](https://coolors.co/contrast-checker/)
 * Docenten
