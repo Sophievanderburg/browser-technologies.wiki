@@ -1,31 +1,33 @@
-# Core functionaliteit 
+## De opdracht
+> Maak een demo op basis van een user story. Zorg dat alle gebruikers, met alle browsers, in iedere context minimaal de core functionaliteit te zien/horen/voelen krijgen en maximaal een hele goede user experience.
+> 
+> **Gebruikte User Story** <br>
+>Ik wil een enquête kunnen invullen over de minor Web Development, met verschillende antwoordmogelijkheden. Als ik de enquête niet afkrijg, wil ik later  weer verder gaan met waar ik ben gebleven.
+
+### Opdelen in de 3 lagen van PE
+![IMG_0098](https://user-images.githubusercontent.com/70577898/162171706-1955eaee-bb69-4762-a031-3cdb502d9e7f.jpg)
 
 
-# Progressive Enhancement
-# Feature Detection hoe dit toe te passen in Web Development
- 
+Om de ervaring zo goed mogelijk te maken is het belangrijk om na te denken over:
+* De vragen die je aan de gebruiker stelt (Welke vragen zijn echt relevant en welke kan ik er beter uitlaten?)
+* Hoe stel je de vragen? (Welke tone of voice gebruik je?)
+* Hoe wordt het antwoord ingevuld? (Welke HTML etc.)
+* Zijn er foute antwoorden?
 
-# Demo
-* De demo is opgebouwd in 3 lagen, volgens het principe van Progressive Enhancement
-* De user experience van de demo is goed
-* Let op leesbaarheidsregels, contrast en kleuren
-* Let op gebruiksvriendelijkheid, zoals affordance en feedback op interactieve elementen
-* De meest 'enhanced' versie is super vet, gaaf en h-e-l-e-maal te leuk om te gebruiken
+## 💻 Test verslag
+### Gebruikte browsers
+* Chrome Desktop
+* Safari Desktop
+* Chrome mobiel
+* Samsung internet mobiel
+* IE op de microsoft surface
 
-
-
-# Readme
-* Een link naar de demo.
-* Een (wireflow) schets van de functionaliteit met een beschrijving van de core functionality. Geef ook aan wat de functional/reliable, usable en pleasurable laag.
-* Een beschrijving van de feature(s)/Browser Technologies die in je demo zijn gebruikt en hoe je dit PE hebt toegepast
-* Een lijst met vier browsers waarin je hebt getest:
-   * voor de desktop 1 Chromium 
-   * 1 niet-Chromium browser
-   * 1 iOS Mobiel
-   * 1 Android OF een Samsung- en een niet-Samsung Android)
-
-* een testverslag met
-    * een beschrijving van de feature-lijst die zijn onderzocht
-    * welke browsers de feature(s) wel/niet ondersteunen
-    * welke functionaliteiten zoals JavaScript je aan en uit hebt gezet in de tests
-    * een screenreader test (dit gaan we bij het volgende vak Human Centred Design doen)
+### Gebruikte tools & bronnen
+* [Caniuse](https://caniuse.com/)
+  * Basic dingen als: padding, margin, flexbox, font-weight, text-transform
+  * Maar ook minder gebruikelijk dingen als: Confirm, border-collapse, eventlistener, sessionStorage & querySelector
+* JavaScript uitzetten in de browser
+* [Gegevens opslaan in sessionstorage](https://webscraping.pro/save-input-value-on-page-refresh-using-sessionstorage/)
+* [Contrast checker](https://coolors.co/contrast-checker/)
+* Docenten
+* Mede studenten
