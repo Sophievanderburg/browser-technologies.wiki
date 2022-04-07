@@ -24,6 +24,8 @@ In het begin krimpte de tabel met de pagina mee. Dit was niet wenselijk, omdat d
 **Confirm voor versturen** <br>
 Als extra functionaliteit heb ik dat de gebruiker moet bevestigen dat hij de enquête wil versturen. Niet op iedere browser werkt dat. Aangezien de website ook gewoon goed werkt zonder de bevestiging, heb ik hier geen echte oplossing voor gezocht. De pagina werkt nog steeds zo goed als het zou kunnen werken en maakt verder niks stuk. <br>
 
+**Gegevens opslaan in sessionStorage** <br>
+Om later verder te kunnen gaan, moet de ingevulde data ergens opgeslagen kunnen worden. Dit heb ik gedaan met sessionStorage. SessionStorage is sowieso bruikbaar op alle nieuwere versies van browsers. Op oudere browser van 2006 of ouder is het niet bruikbaar. Toch gebruik ik deze feature wel, omdat het de pagina niet stuk maakt als er een oudere browser gebruikt wordt.
 
 ### Gebruikte test-browsers
 * Chrome Desktop
