@@ -15,7 +15,17 @@ Om de ervaring zo goed mogelijk te maken is het belangrijk om na te denken over:
 * Zijn er foute antwoorden?
 
 ## 💻 Test verslag
-### Gebruikte browsers
+**Fonts** <br>
+Ik gebruik Arial als font. Ik ging er vanuit dat op bijna iedere computer dit font wel zou staan. Op het device waarop ik ging testen was dat dus niet zo. Ik heb dit opgelost door gebruik te maken van @font-face met meegeleverde font folder. Op deze manier weet ik zeker dat de font bij iedere browser te zien zal zijn.<br>
+
+**Brede tabellen** <br>
+In het begin krimpte de tabel met de pagina mee. Dit was niet wenselijk, omdat de tekst hierdoor heel klein werd. Toen ik dat had aangepast groeide de tabel op mobiel natuurlijk groter dan zijn parent-element. Door een div om de tabel te zetten en overflow-x auto gaat de pagina niet stuk en kan de gebruiker toch de hele tabel zien.<br>
+
+**Confirm voor versturen** <br>
+Als extra functionaliteit heb ik dat de gebruiker moet bevestigen dat hij de enquête wil versturen. Niet op iedere browser werkt dat. Aangezien de website ook gewoon goed werkt zonder de bevestiging, heb ik hier geen echte oplossing voor gezocht. De pagina werkt nog steeds zo goed als het zou kunnen werken en maakt verder niks stuk. <br>
+
+
+### Gebruikte test-browsers
 * Chrome Desktop
 * Safari Desktop
 * Chrome mobiel
